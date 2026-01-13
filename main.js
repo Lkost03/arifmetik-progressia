@@ -1,7 +1,7 @@
-let a1 = Number(prompt("Опыт"));
+let a1 = +(prompt("Опыт"));
 let d = 100;
-let n = Number(prompt("Сколько уровней осталось"));
-
+let lvl = +(prompt("На каком вы сейчас уровне?"));
+let n = (115 - lvl)
 if (isNaN(a1) || isNaN(d) || isNaN(n)) {
   alert("Введите корректные числа!");
 } else {
