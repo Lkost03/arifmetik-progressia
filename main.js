@@ -8,7 +8,7 @@ if (isNaN(a1) || isNaN(d) || isNaN(n)) {
   let sum = 0;
   let current = a1;
 
-  for (let i = 0; i < n; i++) {
+  for (let i = 0; i <= n; i++) {
     sum += current;
     current += d;
   }
